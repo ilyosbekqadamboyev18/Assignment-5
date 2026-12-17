@@ -1,0 +1,4 @@
+line 4: expected 2 values
+line 5: km must be a whole number
+line 8: km must be from 1 to 150
+line 10: km must be from 1 to 150
